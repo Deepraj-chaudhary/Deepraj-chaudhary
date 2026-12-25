@@ -57,8 +57,10 @@ B.Tech Computer Science + M.S. (CND) at **IIIT Hyderabad** (Class of 2028), orig
 
 ## 📡 Telemetry
 <p align="center">
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Deepraj-chaudhary&show_icons=true&theme=radical&hide_border=true&bg_color=0a0820"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepraj-chaudhary&layout=compact&theme=radical&hide_border=true&bg_color=0a0820"/>
+<img src="https://streak-stats.demolab.com/?user=Deepraj-chaudhary&theme=radical&hide_border=true&background=0a0820" alt="Contribution streak"/>
+</p>
+<p align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepraj-chaudhary&layout=compact&theme=radical&hide_border=true&bg_color=0a0820" alt="Top languages"/>
 </p>
 
 ## 📫 Contact
