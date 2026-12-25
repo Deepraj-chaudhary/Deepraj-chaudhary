@@ -9,7 +9,7 @@
 </div>
 
 ## 🛰️ Mission log
-B.Tech Computer Science + M.S. at **IIIT Hyderabad** (Class of 2028), originally from Delhi. I build and run distributed systems, full-stack apps and applied AI tools, and I'm a Codeforces Specialist who enjoys competitive programming.
+B.Tech Computer Science + M.S. (CND) at **IIIT Hyderabad** (Class of 2028), originally from Delhi. I build and run distributed systems, full-stack apps and applied AI tools, and I'm a Codeforces Specialist who enjoys competitive programming.
 
 ## 💼 Flight record
 | Role | Where | When |
