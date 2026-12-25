@@ -26,7 +26,7 @@ B.Tech Computer Science + M.S. (CND) at **IIIT Hyderabad** (Class of 2028), orig
 - 🌳 **Tree-Psych Eval Platform**: agentic AI workflow for clinical psychologists, combining EfficientNet embeddings, the Gemini API and RAG for sub-2-second inference over 500+ records (React, SQL, Python)
 - 🗂️ **[Distributed File System & Collab Editor](https://github.com/Deepraj-chaudhary/OSN-CourseProject-Atari)**: fault-tolerant NFS in C/C++ over TCP sockets, supporting 50 concurrent users, with a custom Trie and 20-entry LRU cache for O(1) lookups
 - 🌾 **[CropGuard AI](https://github.com/amanuniyal5/CropGuard-AI)**: crop-disease PWA with a MobileNetV3 backbone, 97.77% accuracy across 38 classes, and Gemini-generated treatments
-- 🔍 **Chubb Damage Inspector AI**: fraud and tamper detection with Gemini Vision and YOLOv8, over 92% accuracy on 10,000+ simulated vectors
+- 🔍 **[Chubb Damage Inspector AI](https://github.com/aaravsingla/insurance-fraud-ecosystem)**: fraud and tamper detection with Gemini Vision and YOLOv8, over 92% accuracy on 10,000+ simulated vectors
 - 🪐 **[IIIT-Social](https://github.com/Deepraj-chaudhary/IIIT-Social)**: social platform for the IIIT community with a Supabase backend (TypeScript)
 - 🧮 **[NeetCode submissions](https://github.com/Deepraj-chaudhary/neetcode-submissions)**: DSA practice in C++
 
