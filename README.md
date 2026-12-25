@@ -9,25 +9,48 @@
 </div>
 
 ## 🛰️ Mission log
-B.Tech + MS in Computer Science (CND) at **IIIT Hyderabad** (UG 2k23), originally from Delhi, now based in Hyderabad.
+B.Tech Computer Science + M.S. at **IIIT Hyderabad** (Class of 2028), originally from Delhi. I build and run distributed systems, full-stack apps and applied AI tools, and I'm a Codeforces Specialist who enjoys competitive programming.
 
-## 💼 Work
-- 🖥️ **System Administrator** at **[DFL](https://github.com/dfl-iiit)** (IIIT Hyderabad): keeping servers and infrastructure running smoothly
+## 💼 Flight record
+| Role | Where | When |
+|---|---|---|
+| 🖥️ **System Administrator** | [Division of Flexible Learning (DFL), IIIT Hyderabad](https://dfl.iiit.ac.in) | Jul 2025 – Present |
+| 🧪 **Project Intern** | [OpenTheory](https://github.com/OT-SaaS/Opentheory) | Jan 2025 – May 2025 |
+| 🛒 **Freelance Full-Stack Developer** | [Merph.in](https://github.com/Deepraj-chaudhary/Merph.in) | Mar 2024 – Jul 2024 |
 
-## 🔭 Active missions
-- 🛒 **[Merph.in](https://github.com/Deepraj-chaudhary/Merph.in)**: e-commerce storefront with an admin panel, built on Payload CMS (TypeScript, React)
+- **DFL:** I help run the distributed infrastructure behind the platform, which serves peak traffic of 260,000+ daily users. I maintain deployment pipelines and automated tests, and I watch system health with real-time monitoring.
+- **OpenTheory:** I built a Python and SQL backend that connects freelance professionals with enterprise clients, plus a cron-driven matchmaking algorithm over 5,000+ data points.
+- **Merph.in:** I built a MERN storefront from scratch with Payload CMS and REST APIs, and it went on to process 1,000+ orders.
+
+## 🔭 Missions
+- 🌳 **Tree-Psych Eval Platform**: agentic AI workflow for clinical psychologists, combining EfficientNet embeddings, the Gemini API and RAG for sub-2-second inference over 500+ records (React, SQL, Python)
+- 🗂️ **[Distributed File System & Collab Editor](https://github.com/Deepraj-chaudhary/OSN-CourseProject-Atari)**: fault-tolerant NFS in C/C++ over TCP sockets, supporting 50 concurrent users, with a custom Trie and 20-entry LRU cache for O(1) lookups
+- 🌾 **[CropGuard AI](https://github.com/amanuniyal5/CropGuard-AI)**: crop-disease PWA with a MobileNetV3 backbone, 97.77% accuracy across 38 classes, and Gemini-generated treatments
+- 🔍 **Chubb Damage Inspector AI**: fraud and tamper detection with Gemini Vision and YOLOv8, over 92% accuracy on 10,000+ simulated vectors
 - 🪐 **[IIIT-Social](https://github.com/Deepraj-chaudhary/IIIT-Social)**: social platform for the IIIT community with a Supabase backend (TypeScript)
-- 🗂️ **[OSN Course Project: Atari](https://github.com/Deepraj-chaudhary/OSN-CourseProject-Atari)**: distributed network file system in C with multiple storage servers, replication and access control
-- ⚙️ **[OSN-MP2](https://github.com/Deepraj-chaudhary/OSN-MP2)**: low-level operating systems coursework in C
-- 🧮 **[NeetCode submissions](https://github.com/Deepraj-chaudhary/neetcode-submissions)**: DSA practice in C++, synced from NeetCode
+- 🧮 **[NeetCode submissions](https://github.com/Deepraj-chaudhary/neetcode-submissions)**: DSA practice in C++
+
+## 🏆 Achievements
+- 🥇 **1st place out of 500+**, Codathon@CELESTECH 24, University of Delhi (2024)
+- ⚔️ **Codeforces Specialist**
+- 🔬 **Undergraduate researcher at CCNSB, IIITH**: mathematical modelling and complexity analysis of high-dimensional Chemical Reaction Networks (Generalized Mass Action kinetics)
 
 ## ⚙️ Tech stack
+**Languages:** C++ · Python · C · JavaScript · TypeScript · SQL · Bash
+**Web:** React · Next.js · Node.js · Express · Payload CMS · Supabase
+**AI/ML:** PyTorch · OpenCV · Gemini API · YOLOv8 · RAG and agentic workflows
+**Data and systems:** PostgreSQL · SQLite · Linux · Docker · Git · CI/CD
+
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
