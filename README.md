@@ -28,11 +28,12 @@ B.Tech Computer Science + M.S. (CND) at **IIIT Hyderabad** (Class of 2028), orig
 - 🌾 **[CropGuard AI](https://github.com/amanuniyal5/CropGuard-AI)**: crop-disease PWA with a MobileNetV3 backbone, 97.77% accuracy across 38 classes, and Gemini-generated treatments
 - 🔍 **[Chubb Damage Inspector AI](https://github.com/aaravsingla/insurance-fraud-ecosystem)**: fraud and tamper detection with Gemini Vision and YOLOv8, over 92% accuracy on 10,000+ simulated vectors
 - 🪐 **[IIIT-Social](https://github.com/Deepraj-chaudhary/IIIT-Social)**: social platform for the IIIT community with a Supabase backend (TypeScript)
+- 🏁 **[Codeforces solutions](https://github.com/Deepraj-chaudhary/codeforces-solutions)**: my contest solutions in C++, organised by round
 - 🧮 **[NeetCode submissions](https://github.com/Deepraj-chaudhary/neetcode-submissions)**: DSA practice in C++
 
 ## 🏆 Achievements
 - 🥇 **1st place out of 500+**, Codathon@CELESTECH 24, University of Delhi (2024)
-- ⚔️ **Codeforces Specialist**
+- ⚔️ **Codeforces Specialist** ([my solutions](https://github.com/Deepraj-chaudhary/codeforces-solutions))
 - 🔬 **Undergraduate researcher at CCNSB, IIITH**: mathematical modelling and complexity analysis of high-dimensional Chemical Reaction Networks (Generalized Mass Action kinetics)
 
 ## ⚙️ Tech stack
