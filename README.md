@@ -11,6 +11,9 @@
 ## 🛰️ Mission log
 B.Tech + MS in Computer Science (CND) at **IIIT Hyderabad** (UG 2k23), originally from Delhi, now based in Hyderabad.
 
+## 💼 Work
+- 🖥️ **System Administrator** at **[DFL](https://github.com/dfl-iiit)** (IIIT Hyderabad): keeping servers and infrastructure running smoothly
+
 ## 🔭 Active missions
 - 🛒 **[Merph.in](https://github.com/Deepraj-chaudhary/Merph.in)**: e-commerce storefront with an admin panel, built on Payload CMS (TypeScript, React)
 - 🪐 **[IIIT-Social](https://github.com/Deepraj-chaudhary/IIIT-Social)**: social platform for the IIIT community with a Supabase backend (TypeScript)
@@ -25,6 +28,7 @@ B.Tech + MS in Computer Science (CND) at **IIIT Hyderabad** (UG 2k23), originall
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
